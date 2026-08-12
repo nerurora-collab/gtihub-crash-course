@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="367b5fab-88f8-412b-961b-0d01a350f85d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="20b74bceed551d8e20450d777e3f3bfc4a902907" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0031463622285728" />
+      <entry key="MS500" value="1.4787796850986876" />
+      <entry key="S2" value="2.3859243371938854" />
+      <entry key="S5" value="2.72583991546683" />
+      <entry key="S10" value="2.910088973271348" />
+      <entry key="S30" value="7.677930196115299" />
+      <entry key="S60" value="18.092682679979625" />
+      <entry key="M2" value="32.265513725300465" />
+      <entry key="M5" value="54.89254353015081" />
+      <entry key="M10" value="76.53772981332014" />
+      <entry key="M15" value="93.85076713393167" />
+      <entry key="M30" value="129.04505124137276" />
+      <entry key="H1" value="160.98478978906724" />
+      <entry key="H2" value="183.12678542614515" />
+      <entry key="H4" value="196.25235207816684" />
+      <entry key="D1" value="208.4203016915869" />
+      <entry key="W1" value="210.6283629493381" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.900004630148816E-296" />
+      <entry key="S2" value="1.558522541832198E-74" />
+      <entry key="S5" value="2.999751196611004E-30" />
+      <entry key="S10" value="1.731978982727851E-15" />
+      <entry key="S30" value="1.2009203547587691E-5" />
+      <entry key="S60" value="0.003465429783351506" />
+      <entry key="M2" value="0.05887243367339718" />
+      <entry key="M5" value="0.33880283231680314" />
+      <entry key="M10" value="0.8261945777286612" />
+      <entry key="M15" value="1.3299118977475417" />
+      <entry key="M30" value="2.433463025030457" />
+      <entry key="H1" value="3.4440938052607497" />
+      <entry key="H2" value="4.137714627313959" />
+      <entry key="H4" value="4.545327415535675" />
+      <entry key="D1" value="4.920722029679556" />
+      <entry key="W1" value="4.988585693834587" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.19667004421566442" />
+      <entry key="MS500" value="1.0845479193461594" />
+      <entry key="S2" value="2.2227034581046667" />
+      <entry key="S5" value="2.6514998439535695" />
+      <entry key="S10" value="2.8711779166429707" />
+      <entry key="S30" value="7.664183108721233" />
+      <entry key="S60" value="18.088659272750075" />
+      <entry key="M2" value="32.31957573399769" />
+      <entry key="M5" value="55.227757027318255" />
+      <entry key="M10" value="77.36071390434833" />
+      <entry key="M15" value="95.17755073186225" />
+      <entry key="M30" value="131.47585435685818" />
+      <entry key="H1" value="164.42704645697822" />
+      <entry key="H2" value="187.2634062943805" />
+      <entry key="H4" value="200.79708094986856" />
+      <entry key="D1" value="213.34091601492307" />
+      <entry key="W1" value="215.616933050998" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3HmcklbZhnFGfPadwPb5qqvPDRs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "20b74bce",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/Noxrest/PycharmProjects/Git course/01 Starting Project",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Noxrest\PycharmProjects\Git course\01 Starting Project" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="367b5fab-88f8-412b-961b-0d01a350f85d" name="Changes" comment="" />
+      <created>1786476829297</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786476829297</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="feature-restructure" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="" />
+  </component>
+</project>
